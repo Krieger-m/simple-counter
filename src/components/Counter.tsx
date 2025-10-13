@@ -6,7 +6,7 @@ const Counter = ({ countValue = 0 }: CounterProps ) => {
     return (
         <section data-test='counter-section'>
             <p>
-                Click to increment
+                Count:
             </p>
             <div>
                 {countValue}

@@ -10,12 +10,10 @@ describe('Counter.cy.tsx', () => {
     })
     
     it('component renders successfull', () => {;
-      
     })
   
     it('renders and contains a section ', () => {
       cy.get('section')
-      
     })
     
     it('renders the number 0 ', () => {
@@ -54,7 +52,6 @@ describe('Counter.cy.tsx', () => {
       cy.get('p')
         .invoke('text')
         .then((content) => {
-          console.log(content);
           expect(content.length).to.be.greaterThan(5);
         });
 
@@ -66,7 +63,6 @@ describe('Counter.cy.tsx', () => {
       cy.get('button')
         .invoke('text')
         .then((content) => {
-          console.log(content);
           expect(content).to.eq('count');
         });
 
