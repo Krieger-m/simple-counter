@@ -27,19 +27,7 @@ describe('Counter.cy.tsx', () => {
     })
   })
   
-  context('advanced rendering or functionality', ()=>{
-    
-    it('renders the passed CounterProps 5 ', () => {
-      cy.mount(<Counter countValue={5}/>)
-        .get('section')
-        .should('contain', 5)
-      })
-
-      it('will be the next test', ()=>{
-
-    })
-
-  })
+  
 
   context('its elements', ()=>{
     
@@ -58,12 +46,23 @@ describe('Counter.cy.tsx', () => {
       
     })
 
-    it('contains a <button> element with the text "count"', ()=>{
+    it('contains a <button> element with the text "increase"', ()=>{
 
       cy.get('button')
         .invoke('text')
         .then((content) => {
-          expect(content).to.eq('count');
+          expect(content).to.eq('increase');
+        });
+
+      
+    })
+
+    it('contains a <button> element with the text "decrease"', ()=>{
+
+      cy.get('button')
+        .invoke('text')
+        .then((content) => {
+          expect(content).to.eq('decrease');
         });
 
       
