@@ -24,7 +24,7 @@ export const header = style({
     ...sharedPad
 })
 
-export const buttonBase = style({
+const buttonBase = style({
     background: 'black',
     color: 'white',
     fontWeight: 700,
@@ -32,25 +32,23 @@ export const buttonBase = style({
     ":hover":{
         backgroundColor: 'grey',
     },
+})
+
+const blue_bg= style({
     ':active':{
         backgroundColor: 'blue',
     },
 })
-export const decreaseButtonBase = style({
-    background: 'black',
-    color: 'white',
-    fontWeight: 700,
-    fontSize: 20,
-    ":hover":{
-        backgroundColor: 'grey',
-    },
+
+
+const red_bg= style({
     ':active':{
         backgroundColor: 'red',
     },
 })
 
-export const increaseButton = style([buttonBase, pad_round])
-export const decreaseButton = style([decreaseButtonBase, pad_round])
+export const increaseButton = style([buttonBase, pad_round, blue_bg])
+export const decreaseButton = style([buttonBase, pad_round, red_bg])
 
 
 export const countZero = style({
