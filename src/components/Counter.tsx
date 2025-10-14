@@ -2,15 +2,7 @@
 
 
 import { useState } from "react";
-import {
-  pad_round,
-  increaseButton,
-  container,
-  countNormal,
-  countZero,
-  header,
-  decreaseButton,
-} from "./counterStyle.css";
+
 
 
 interface CounterProps {
@@ -31,23 +23,19 @@ const Counter = ({ countValue = 0 }: CounterProps) => {
 
   return (
     <section
-      className={`${container} ${pad_round}`}
       data-test="counter-section"
     >
       <div >
-        <p className={`${header}`}>Count:</p>
+        <p >Count:</p>
         <div
           data-test="valueDiv"
-          className={
-            count < 1 ? `${countZero} ${pad_round}` : `${countNormal} ${pad_round}`
-          }
         >
           {count}
         </div>
-        <button onClick={handleIncrease} className={`${increaseButton}`}>
+        <button onClick={handleIncrease} >
           increase
         </button>
-        <button onClick={handleDecrease} className={`${decreaseButton}`}>
+        <button onClick={handleDecrease} >
           decrease
         </button>
       </div>
