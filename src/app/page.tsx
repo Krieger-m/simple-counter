@@ -1,13 +1,12 @@
 
-import Image from "next/image";
 import styles from "./page.module.css";
-import Counter from "@/components/Counter";
+import CounterContainer from "@/components/CounterContainer";
 
 
 export default function Home() {
   return (
     <div className={styles.page}>
-      <Counter  />
+      <CounterContainer  />
     </div>
   );
 }
